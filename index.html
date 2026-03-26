@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+  <meta name="description" content="Konten unduhan Youtube dapat Anda pilih dan unduh sesuai dengan spesifikasi yang ingin Anda terapkan.">
+  <title>TubeSave — YouTube Downloader | Video & Audio</title>
+  <link rel="icon" href="assets/tube.jpeg" type="image/x-icon" sizes="16x16">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <div class="logo">
+      <i class="fab fa-youtube"></i>
+      TubeSave
+    </div>
+    <span class="header-badge"><i class="fas fa-check"></i> Gratis</span>
+  </header>
+
+  <main>
+    <div class="hero-text">
+      <h1>Download YouTube<br>Video & Audio</h1>
+      <p>Unduh konten video pilihan Anda pada Youtube disini dengan berbagai pilihan spesifikasi yang bisa Anda setel sendiri sesuai kemauan Anda.</p>
+      <br><p><strong>Fast</strong> | <strong>Safe</strong> | <strong>Work 100%</strong></p>
+    </div>
+
+    <div class="input-card">
+      <div class="input-row">
+        <i class="fab fa-youtube input-icon"></i>
+        <input type="text" id="urlInput" placeholder="https://youtu.be/... atau https://www.youtube.com/watch?v=..." autocomplete="off">
+        <button class="btn-go" id="btnGo">
+          <i class="fas fa-arrow-right"></i>
+          <span>Proses</span>
+        </button>
+      </div>
+    </div>
+
+    <div class="status" id="statusEl"></div>
+
+    <div class="result" id="resultEl">
+      <div class="video-wrap">
+        <img id="thumbnail" src="" alt="Thumbnail">
+      </div>
+
+      <div class="meta" id="metaEl">
+        <span><i class="fas fa-heading"></i> <span id="title">-</span></span>
+        <span><i class="far fa-clock"></i> <span id="duration">-</span></span>
+        <span><i class="fas fa-user"></i> <span id="author">-</span></span>
+        <span><i class="fas fa-chart-line"></i> <span id="views">-</span></span>
+      </div>
+
+      <div class="dl-section">
+        <div class="dl-label">Pilih kualitas video</div>
+        <div class="quality-group" id="qualityGroup">
+          <button class="quality-btn" data-quality="360p">360p</button>
+          <button class="quality-btn" data-quality="480p">480p</button>
+          <button class="quality-btn active" data-quality="720p">720p</button>
+          <button class="quality-btn" data-quality="1080p">1080p</button>
+        </div>
+
+        <button class="btn-download" id="btnDownloadVideo">
+          <i class="fas fa-download"></i>
+          <span>Download Video</span>
+        </button>
+
+        <button class="btn-download btn-audio" id="btnDownloadAudio">
+          <i class="fas fa-music"></i>
+          <span>Download Audio (MP3)</span>
+        </button>
+      </div>
+    </div>
+
+    <div class="cooldown-box" id="cooldownBox">
+      <div class="cooldown-icon">
+        <i class="fas fa-hourglass-half"></i>
+      </div>
+      <div class="cooldown-content">
+        <div class="cooldown-title">Masa Tunggu Aktif</div>
+        <div class="cooldown-text">Tunggu sebentar sebelum download lagi</div>
+      </div>
+      <div class="cooldown-timer" id="cooldownTimer">00:00</div>
+    </div>
+
+    <div class="info-box">
+      <i class="fab fa-youtube"></i>
+      <span>
+        <strong>Cara menggunakan:</strong> Salin link YouTube (bisa dari share, URL video, atau shortlink), paste di atas, klik Proses.
+        Pilih kualitas video yang diinginkan, lalu klik Download Video atau Download Audio (MP3).
+        <br><br>
+        <strong>Masa Tunggu 30 detik</strong> untuk menjaga stabilitas server.
+      </span>
+    </div>
+  </main>
+
+  <footer>
+    <span>&copy; 2025 TubeSave | Putra</span>
+    <div class="footer-links">
+      <a href="#">FAQ</a>
+      <a href="#">Tentang</a>
+    </div>
+  </footer>
+
+  <div class="dl-overlay" id="dlOverlay">
+    <div class="dl-box">
+      <i class="fas fa-cloud-arrow-down"></i>
+      <h4>Mengunduh</h4>
+      <p id="dlText">Mempersiapkan file...</p>
+      <div class="progress-track">
+        <div class="progress-fill" id="dlFill" style="width:0%"></div>
+      </div>
+    </div>
+  </div>
+
+  <script src="main.js"></script>
+
+</body>
+</html>

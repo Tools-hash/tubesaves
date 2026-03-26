@@ -1,0 +1,8 @@
+{
+  "name": "tubesave",
+  "version": "1.0.0",
+  "description": "YouTube Downloader - Download video & audio",
+  "dependencies": {
+    "@distube/ytdl-core": "^4.16.6"
+  }
+}
